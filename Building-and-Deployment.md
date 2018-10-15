@@ -16,7 +16,7 @@ Use the ZIP deploy for .net framework 2.1 to deploy your lambda.  Ensure that yo
 Use dotnet publish to publish the website to a folder.  Create a ZIP archive containing:
 - a folder called publish with the contents of dotnet publish output
 - a folder called .ebextensions witha all of the YAML config files found in AWS/Docker/Extensions
-  - either use the PROD or QA folders in AWS/Docker/Extension not both, and endsure you edit them for your VPC, CERT, etc.
+  - either use the PROD or QA folders in AWS/Docker/Extension not both, and ensure you edit them for your VPC, CERT, Subnts and a Custom security group that has access to your aurora server.
 - at the root add the files fond in AWS/Docker called Dockerfile and Dockerrun.aws.json
 
 ### Deploying the website to AWS Elastic Beanstalk
