@@ -1,8 +1,8 @@
 # Welcome to the Asset Compliance Tracker (ACT)
 
-[Overview](https://github.com/csg-i/assetcompliancetracker/Overview.JPG)
+[Overview](assetcompliancetracker/Overview.JPG)
 
-[Dashboard](https://github.com/csg-i/assetcompliancetracker/Dashboard.JPG)
+[Dashboard](assetcompliancetracker/Dashboard.JPG)
 
 [Create New Specification - Step 1](https://github.com/csg-i/assetcompliancetracker/CreateStep1.png)
 
