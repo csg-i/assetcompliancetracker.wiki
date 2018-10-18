@@ -17,5 +17,7 @@ Screenshots:
 * [Edit Specification Step 2](https://github.com/csg-i/assetcompliancetracker/blob/master/Doc/EditSpecStep2.JPG)
 * [Edit Specification Step 3](https://github.com/csg-i/assetcompliancetracker/blob/master/Doc/EditSpecStep3.JPG)
 * [Edit Specification Step 4](https://github.com/csg-i/assetcompliancetracker/blob/master/Doc/EditSpecStep4.JPG)
+* The Compliance Review gathers and displays data from Chef for Nodes associated to the Specification for a given environment.  Using the Nodes menu option, search for a Node.  The middle button on the search results opens the Compliance Review results.  Each failure item is listed and indicates why it failed as well as suggestions on how to resolve it.  
+[Compliance Review](https://github.com/csg-i/assetcompliancetracker/blob/master/Doc/ComplianceReview.JPG)
 
 For detailed information, here is a [PowerPoint](https://github.com/csg-i/assetcompliancetracker/blob/master/Doc/ACT%20Overview%20-%20Open%20Source.pptx) that walks you though the ACT GUI.
